@@ -17,11 +17,11 @@
 ### Required
 
 - [Reas, C., *{Software} Structures*, whitney.org, 2008.](https://artport.whitney.org/commissions/softwarestructures/text.html) (the first two sections: *Software & Drawing* and *Sol & Software*).
+- [Hui Kyong Chun, W., *On Software, or the Persistence of Visual Knowledge* in Grey Room, MIT Press, 2004.](https://github.com/periode/computational-representations/blob/master/resources/readings/OnSoftware.pdf)
 
 ### Optional
 
 - [Sack, W., *Memory*, in Software Studies: A Lexicon, Fuller, M., MIT Press, 2008.](https://github.com/periode/computational-representations/blob/master/resources/readings/Memory.pdf)
-- [Hui Kyong Chun, W., *On Software, or the Persistence of Visual Knowledge* in Grey Room, MIT Press, 2004.](https://github.com/periode/computational-representations/blob/master/resources/readings/OnSoftware.pdf)
 - [Galloway, A., *Language Wants to be Overlooked: On Software and Ideology*, in Journal of Visual Cultures, SAGE, 2006.](https://github.com/periode/computational-representations/blob/master/resources/readings/LanguageWantsToBeOverlooked.pdf)
 
 ## Day 3 - 31.01
@@ -39,9 +39,9 @@
 ### Required
 
 - [Blank, J., *NetArt*, 1996.](http://www.irational.org/cern/netart.txt)
+- [Marche, S., *The Crisis in Connectivity*, LA Review of Books, 2018.](https://lareviewofbooks.org/article/crisis-intimacy-age-digital-connectivity/#!)
 
 ### Optional
 
 - [Driscoll, M., *Color Coded: Mendi + Keith Obadike's Black.Net.Art Actions and the Language of Computer Networks*, The Black Scholar, 2017.](https://github.com/periode/computational-representations/blob/master/resources/readings/ColorCoded.pdf)
 - [Ascott, R., *Is There Love in the Telematic Embrace?*, Art Journal, 1990.](https://github.com/periode/computational-representations/blob/master/resources/readings/IsThereLoveInTheTelematicEmbrace.pdf)
-- [Marche, S., *The Crisis in Connectivity*, LA Review of Books, 2018.](https://lareviewofbooks.org/article/crisis-intimacy-age-digital-connectivity/#!)
