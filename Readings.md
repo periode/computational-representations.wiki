@@ -29,6 +29,7 @@
 ### Required
 
 - [Flusser, V., *A New Imagination* in Writings, University of Minnesotta Press, 2002.](https://github.com/periode/computational-representations/blob/master/resources/readings/ANewImagination.pdf)
+- [Cramer, F., Ulrike, G., *Software Art*, netzliteratur.net, 2001.](https://www.netzliteratur.net/cramer/software_art_-_transmediale.html)
 
 ### Optional
 
